@@ -4,8 +4,12 @@ requires = [
     "numpy",
     "nexusformat",
     "xarray",
+    "xarray_lmfit",
     "matplotlib",
     "hvplot",
+    "holoviews",
+    "lmfit",
+    "lmfitxps",
     ]
 build-backend = "setuptools.build_meta"
 
