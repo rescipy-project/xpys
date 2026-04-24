@@ -1,0 +1,36 @@
+[build-system]
+requires = [
+    "setuptools >= 64",
+    "numpy",
+    "nexusformat",
+    "xarray",
+    "matplotlib",
+    "hvplot",
+    ]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xpys"
+dynamic = ["version"]
+authors = [
+  { name="Mirco Panighel", email="mirkopanighel@gmail.com" },
+]
+description = "Input/output and analysis of XPS spectra."
+readme = "README.md"
+requires-python = ">=3.8"
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Natural Language :: English",
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+license = "MIT"
+license-files = ["LICEN[CS]E*"]
+
+[project.urls]
+Homepage = "https://github.com/xpys/xpys"
+Issues = "https://github.com/xpys/xpys/issues"
+
+[tool.setuptools.dynamic]
+version = {attr = "xpys.__version__"}
